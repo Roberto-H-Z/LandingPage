@@ -1,0 +1,336 @@
+/* Search Page Modern Minimalist Styles */
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Page Title */
+h2.mb-3 {
+    font-size: var(--font-size-3xl);
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-2xl) !important;
+    letter-spacing: -0.02em;
+}
+
+/* Cards - Modern Design */
+.card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 1px 3px var(--color-shadow);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px var(--color-shadow-md);
+}
+
+.card-body {
+    padding: var(--spacing-xl);
+}
+
+.card-title {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Form Labels */
+.form-label {
+    display: block;
+    font-weight: 500;
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    gap: var(--spacing-sm);
+    align-items: stretch;
+}
+
+/* Form Controls - Modern Input Styling */
+.form-control,
+.form-select {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+    background-color: var(--color-bg-subtle);
+    transition: all var(--transition-base);
+    outline: none;
+    flex: 1;
+    font-family: var(--font-family);
+}
+
+.form-control::placeholder {
+    color: var(--color-text-muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-primary);
+    background-color: var(--color-bg);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-control:hover,
+.form-select:hover {
+    border-color: var(--color-border-hover);
+}
+
+/* Buttons - Modern Style */
+.btn {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-base);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    white-space: nowrap;
+    font-family: var(--font-family);
+}
+
+.btn-primary {
+    color: white;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    box-shadow: 0 2px 4px var(--color-shadow);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px var(--color-shadow-md);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-outline-secondary {
+    color: var(--color-text-secondary);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+}
+
+.btn-outline-secondary:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    background: var(--color-bg-hover);
+}
+
+/* Text Muted - Tips and Small Text */
+.text-muted {
+    color: var(--color-text-muted) !important;
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+}
+
+.d-block {
+    display: block;
+}
+
+.mt-2 {
+    margin-top: var(--spacing-sm) !important;
+}
+
+.mb-3 {
+    margin-bottom: var(--spacing-lg) !important;
+}
+
+/* Row and Columns */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 calc(-1 * var(--spacing-sm));
+}
+
+.g-3 {
+    gap: var(--spacing-lg);
+}
+
+.col-12 {
+    flex: 0 0 100%;
+    padding: 0 var(--spacing-sm);
+}
+
+@media (min-width: 768px) {
+    .col-md-4 {
+        flex: 0 0 33.333%;
+        max-width: 33.333%;
+    }
+
+    .col-md-8 {
+        flex: 0 0 66.666%;
+        max-width: 66.666%;
+    }
+}
+
+/* Alert - Modern Alert Design */
+.alert {
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    border: none;
+    margin-bottom: var(--spacing-md);
+}
+
+.alert-warning {
+    background-color: #fef3c7;
+    color: #92400e;
+    border-left: 3px solid #f59e0b;
+}
+
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+/* List Group - Results List */
+.list-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding: 0;
+    list-style: none;
+}
+
+.list-group-item {
+    background: var(--color-bg-subtle);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-base);
+    text-decoration: none;
+    color: var(--color-text);
+    display: block;
+}
+
+.list-group-item-action:hover {
+    background: var(--color-bg);
+    border-color: var(--color-primary);
+    box-shadow: 0 2px 8px var(--color-shadow);
+    transform: translateX(4px);
+    cursor: pointer;
+}
+
+.list-group-item-action:active {
+    transform: translateX(2px);
+}
+
+/* Flex Utilities */
+.d-flex {
+    display: flex;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+/* Font Weight */
+.fw-semibold {
+    font-weight: 600;
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-xs);
+}
+
+.list-group-item small.text-muted {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary) !important;
+    display: block;
+    margin-top: var(--spacing-xs);
+}
+
+/* Badge - Modern Badge Design */
+.badge {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+}
+
+.text-bg-secondary {
+    background: linear-gradient(135deg, var(--color-secondary), #475569);
+    color: white;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: var(--spacing-md);
+    }
+
+    h2.mb-3 {
+        font-size: var(--font-size-2xl);
+    }
+
+    .input-group {
+        flex-wrap: wrap;
+    }
+
+    .btn {
+        flex: 1 1 auto;
+        min-width: 100px;
+    }
+
+    .card-body {
+        padding: var(--spacing-lg);
+    }
+}
+
+/* Advanced Search Section Specific */
+h5.card-title {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+/* Smooth animations for results appearing */
+.list-group-item {
+    animation: fadeInSlide 0.3s ease-out backwards;
+}
+
+.list-group-item:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.list-group-item:nth-child(2) {
+    animation-delay: 0.05s;
+}
+
+.list-group-item:nth-child(3) {
+    animation-delay: 0.1s;
+}
+
+.list-group-item:nth-child(4) {
+    animation-delay: 0.15s;
+}
+
+.list-group-item:nth-child(5) {
+    animation-delay: 0.2s;
+}
+
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

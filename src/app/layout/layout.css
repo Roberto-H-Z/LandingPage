@@ -1,0 +1,173 @@
+/* Modern Minimalist Layout Styles */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-lg) var(--spacing-2xl);
+    background-color: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 1px 3px var(--color-shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+}
+
+.brand {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-text);
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.menu a {
+    position: relative;
+    padding: var(--spacing-sm) var(--spacing-md);
+    text-decoration: none;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+    white-space: nowrap;
+}
+
+.menu a:hover {
+    color: var(--color-text);
+    background-color: var(--color-bg-hover);
+}
+
+.menu a.active {
+    color: var(--color-primary);
+    background-color: rgba(37, 99, 235, 0.08);
+    font-weight: 600;
+}
+
+.menu a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+    border-radius: var(--radius-sm);
+}
+
+/* Search Form Styles */
+.topbar form {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.topbar input.form-control {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+    background-color: var(--color-bg-subtle);
+    transition: all var(--transition-base);
+    outline: none;
+    min-width: 200px;
+}
+
+.topbar input.form-control::placeholder {
+    color: var(--color-text-muted);
+}
+
+.topbar input.form-control:focus {
+    border-color: var(--color-primary);
+    background-color: var(--color-bg);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.topbar button.btn {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: white;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: 0 1px 2px var(--color-shadow);
+}
+
+.topbar button.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px var(--color-shadow-md);
+}
+
+.topbar button.btn:active {
+    transform: translateY(0);
+}
+
+/* Content Area */
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-2xl);
+    min-height: calc(100vh - 160px);
+    background-color: var(--color-bg);
+    border-radius: var(--radius-lg);
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: 0 1px 3px var(--color-shadow);
+}
+
+/* Footer */
+.footer {
+    padding: var(--spacing-xl) var(--spacing-2xl);
+    text-align: center;
+    background-color: var(--color-bg);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    margin-top: auto;
+}
+
+.footer small {
+    display: block;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .topbar {
+        flex-wrap: wrap;
+        gap: var(--spacing-md);
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .content {
+        margin: var(--spacing-md);
+        padding: var(--spacing-lg);
+    }
+
+    .topbar input.form-control {
+        min-width: 150px;
+    }
+}
